@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tumiso Moloi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#home" class="logo">TM<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#careers">Interests</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#github" class="nav-cta">GitHub ↗</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <!-- HERO (picture #1) -->
+  <section id="home" class="hero">
+    <div class="hero-text reveal">
+      <span class="status"><i></i> Open to opportunities</span>
+      <h1>Tumiso <span class="accent">Moloi</span></h1>
+      <p class="role">Computer Science Student &amp; Aspiring Software Developer</p>
+      <p class="lead">I build clean front ends, reliable back ends and well-designed databases, and I'm growing into data engineering and data science.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View my work <span>→</span></a>
+        <a href="#github" class="btn btn-ghost">My GitHub</a>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-frame">
+        <img src="images/profile.jpeg" alt="Tumiso Moloi" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-fallback',textContent:'TM'}))" />
+      </div>
+      <div class="floating-badge badge-1"><span class="mono">&lt;/&gt;</span> Developer</div>
+      <div class="floating-badge badge-2"><span class="mono">{ }</span> Data</div>
+    </div>
+  </section>
+
+  <!-- ABOUT (picture #2) -->
+  <section id="about" class="section">
+    <div class="section-head reveal">
+      <span class="kicker">01 — About</span>
+      <h2 class="section-title">About <span class="accent">me</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-photo reveal">
+        <img src="images/profile.jpeg" alt="Tumiso Moloi" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-fallback square',textContent:'TM'}))" />
+      </div>
+      <div class="about-text reveal">
+        <h3>Who I am</h3>
+        <p>I'm Tumiso Moloi, a Diploma in Computer Science student at Tshwane University of Technology (TUT). I enjoy turning ideas into working software, from the interface people click on to the database behind it.</p>
+        <p>I'm currently doing my Work Integrated Learning (WIL) at the Informatics Community Engagement Programme (ICEP), where I apply what I've learned to real projects and keep improving every day.</p>
+        <div class="stats">
+          <div class="stat"><span class="stat-num">9+</span><span class="stat-label">Languages &amp; tools</span></div>
+          <div class="stat"><span class="stat-num">6</span><span class="stat-label">Months WIL</span></div>
+          <div class="stat"><span class="stat-num">3</span><span class="stat-label">Career paths</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER INTERESTS -->
+  <section id="careers" class="section alt">
+    <div class="section-head reveal">
+      <span class="kicker">02 — Interests</span>
+      <h2 class="section-title">Career <span class="accent">interests</span></h2>
+    </div>
+    <div class="cards-3">
+      <div class="card interest reveal">
+        <span class="num">01</span>
+        <h3>Software Development</h3>
+        <p>Designing and building full-stack applications with clean, maintainable code, from the front end to the back end.</p>
+      </div>
+      <div class="card interest reveal">
+        <span class="num">02</span>
+        <h3>Data Engineering</h3>
+        <p>Building pipelines and well-structured databases that move, store and prepare data reliably.</p>
+      </div>
+      <div class="card interest reveal">
+        <span class="num">03</span>
+        <h3>Data Science</h3>
+        <p>Using data, Python and SQL to find patterns, answer questions and support better decisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-head reveal">
+      <span class="kicker">03 — Work</span>
+      <h2 class="section-title">Selected <span class="accent">projects</span></h2>
+      <p class="section-sub">Real systems I've helped build, from a hackathon win to platforms used on campus.</p>
+    </div>
+    <div class="cards-2">
+      <!-- Copy this block for each project -->
+      <article class="card project reveal">
+        <div class="project-img">
+          <img src="images/intelliresponse.png" alt="IntelliResponse home page" loading="lazy" />
+          <span class="project-badge">🏆 Winner · Tshwane Varsity Hackathon 2026</span>
+        </div>
+        <div class="project-body">
+          <h3>IntelliResponse</h3>
+          <p class="tagline">See the signal. Send the right response.</p>
+          <p>A predictive maintenance platform for municipal infrastructure. Dash cams and vibration/GPS sensors on municipal vehicles collect road data, and citizens can report the problems sensors miss. AI turns that evidence into reports automatically and forecasts faults before they happen.</p>
+          <p class="my-role"><strong>My role:</strong> Full-stack &amp; DevOps. I built and ran the CI/CD pipelines and kept the system stable, working across the React/Vite front end and the C# back end.</p>
+          <div class="tags"><span>React</span><span>Vite</span><span>JavaScript</span><span>C#</span><span>CI/CD</span></div>
+        </div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-img">
+          <img src="images/smart-campus.png" alt="TUT Smart Campus home page" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <h3>TUT Smart Campus</h3>
+          <p class="tagline">One campus. Every system. One sign-in.</p>
+          <p>A single sign-on gateway for Tshwane University of Technology. It puts several campus systems, including UniSync, behind one login, so students don't have to juggle links and passwords.</p>
+          <p class="my-role"><strong>My role:</strong> Front-end developer. I built the interface in React and JavaScript.</p>
+          <div class="tags"><span>React</span><span>JavaScript</span></div>
+        </div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-img">
+          <img src="images/unisync.png" alt="UniSync home page" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <h3>UniSync</h3>
+          <p class="tagline">TUT Faculty of ICT · WIL project at ICEP</p>
+          <p>An attendance and timetabling platform for TUT's Faculty of ICT. Students and lecturers check in by tapping their TUT cards at NFC terminals, and attendance is tracked in real time. The platform also has role-based access and is POPIA-compliant.</p>
+          <p class="my-role"><strong>My role:</strong> Front-end developer working in React, Vite and JavaScript, with some back-end work in C#.</p>
+          <div class="tags"><span>React</span><span>Vite</span><span>JavaScript</span><span>C#</span><span>NFC</span></div>
+        </div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-img">
+          <img src="images/soft-agri.png" alt="Soft-Agri sign-in page" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <h3>Soft-Agri</h3>
+          <p class="tagline">Grow smarter. Water wiser.</p>
+          <p>A sensor-based farm management system that shows soil moisture, weather, irrigation, fire risk and movement (pest and theft detection) on one dashboard.</p>
+          <p class="my-role"><strong>My role:</strong> Database &amp; back-end developer. I designed the full PostgreSQL database and built the Python back end.</p>
+          <div class="tags"><span>Python</span><span>PostgreSQL</span><span>IoT sensors</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- LANGUAGES & SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="section-head reveal">
+      <span class="kicker">04 — Skills</span>
+      <h2 class="section-title">Languages <span class="accent">&amp; skills</span></h2>
+    </div>
+
+    <div class="lang-grid reveal">
+      <span class="lang">Java</span>
+      <span class="lang">Python</span>
+      <span class="lang">JavaScript</span>
+      <span class="lang">React (Vite)</span>
+      <span class="lang">HTML</span>
+      <span class="lang">CSS</span>
+      <span class="lang">SQL</span>
+      <span class="lang">PL/SQL</span>
+      <span class="lang">MySQL</span>
+      <span class="lang">PostgreSQL</span>
+    </div>
+
+    <div class="cards-4">
+      <div class="card skill reveal">
+        <h4>Databases</h4>
+        <ul><li>SQL Querying</li><li>Database Design</li><li>Backend Database Integration</li><li>CRUD Operations</li></ul>
+      </div>
+      <div class="card skill reveal">
+        <h4>Software Development</h4>
+        <ul><li>Front End Coding</li><li>Backend Coding</li><li>Web Design</li><li>Debugging</li></ul>
+      </div>
+      <div class="card skill reveal">
+        <h4>Systems &amp; Tools</h4>
+        <ul><li>Git / GitHub</li><li>Linux System Administration</li><li>Network Security</li></ul>
+      </div>
+      <div class="card skill reveal">
+        <h4>Professional Skills</h4>
+        <ul><li>Problem Solving</li><li>Strong Communication</li><li>Teamwork</li><li>Computer Literacy</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section-head reveal">
+      <span class="kicker">05 — Experience</span>
+      <h2 class="section-title">My <span class="accent">journey</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="dot"></div>
+        <div class="card timeline-card">
+          <span class="date">Education</span>
+          <h3>Diploma in Computer Science</h3>
+          <p class="org">Tshwane University of Technology (TUT)</p>
+          <p>Studied programming, databases, web development, networking and systems. This is where I built my foundation in Java, Python, SQL and web technologies.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="dot active"></div>
+        <div class="card timeline-card">
+          <span class="date current">August 2026 – Current</span>
+          <h3>WIL Programme</h3>
+          <p class="org">Informatics Community Engagement Programme (ICEP)</p>
+          <p>A 6-month Work Integrated Learning placement where I apply my software development and database skills in a real working environment, collaborating with a team on community-focused projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GITHUB -->
+  <section id="github" class="section github">
+    <div class="github-box reveal">
+      <svg class="gh-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <h2>Check out my code</h2>
+      <p>See my projects, contributions and what I'm working on next.</p>
+      <a href="https://github.com/tumisomoloi" target="_blank" rel="noopener" class="btn btn-light btn-lg">Visit my GitHub <span>↗</span></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Tumiso Moloi</p>
+    <p class="mono">Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
